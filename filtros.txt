@@ -1,0 +1,3 @@
+Em aberto : active=true^stateNOT IN3,4
+Atrasadas : <em aberto>^end_date<agora^stateNOT IN0,3,4
+Falhas/ano: close_code=unsuccessful
